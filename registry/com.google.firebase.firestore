@@ -3,7 +3,7 @@
   "name": "com.google.firebase.firestore",
   "description": "Store and synchronize scalable document data.",
   "dist-tags": {
-    "latest": "13.16.0",
+    "latest": "14.3.0",
     "recommended": "13.15.0"
   },
   "versions": {
@@ -35,6 +35,21 @@
         "tarball": "https://dl.google.com/games/registry/unity/com.google.firebase.firestore/com.google.firebase.firestore-13.16.0.tgz",
         "shasum": "b74f500414aa45ee6a5eb36b4887976a7d92838c",
         "integrity": "sha512-fmEBZuiaNfUrRtMbqxX7zQcgh6ZAlLR0rumDVIPjcWCwAltq7srlH0sCExL0plwp4Jf99D/TA+nBOVF6KcqZdA=="
+      }
+    },
+    "14.3.0": {
+      "_id": "com.google.firebase.firestore@14.3.0",
+      "name": "com.google.firebase.firestore",
+      "version": "14.3.0",
+      "displayName": "Cloud Firestore",
+      "description": "Store and synchronize scalable document data.",
+      "dependencies": {
+        "com.google.firebase.app": "14.3.0"
+      },
+      "dist": {
+        "tarball": "https://dl.google.com/games/registry/unity/com.google.firebase.firestore/com.google.firebase.firestore-14.3.0.tgz",
+        "shasum": "ce783c8425c1616be85051da50031382ecd393af",
+        "integrity": "sha512-X+7ZqZg5RgEBHkFjCktxzKkTR9cLV4Co9TtCO2ZOUJCKPlE2RDz5xlvRiFwoV0Wf3Dnm3Ji/y8KgfQ4raM4wBQ=="
       }
     }
   }
